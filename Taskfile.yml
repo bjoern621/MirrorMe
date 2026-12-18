@@ -8,9 +8,7 @@ includes:
     flatten: true
     vars:
       TAG_PREFIX: v
-      FORGE: github
       BRANCH: main
-      CHANGELOG: CHANGELOG.md
       PREPARE: tools/release-json.sh
       CI: true
 
